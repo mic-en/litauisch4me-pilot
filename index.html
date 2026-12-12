@@ -5,13 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ffffff">
     <title>Litauisch4ME</title>
-    <script type="module" crossorigin src="/litauisch4me-pilot/assets/index-Cqo1KJoM.js"></script>
-    <link rel="stylesheet" crossorigin href="/litauisch4me-pilot/assets/index-BNVSQzeI.css">
+    <script type="module" crossorigin src="/litauisch4me-pilot/assets/index-CoJyHIBf.js"></script>
+    <link rel="stylesheet" crossorigin href="/litauisch4me-pilot/assets/index-Z8Vwg6ZT.css">
   </head>
   <body>
     <header class="site-header">
       <a class="wordmark" href="#" aria-label="Litauisch4ME – Kursübersicht"><span lang="lt">Labas!</span> Litauisch4ME</a>
-      <span class="header-note">Litauisch im Alltag</span>
+      <div class="header-account">
+        <div class="header-sync">
+          <div id="header-sync">
+            <span id="sync-label" aria-hidden="true"></span>
+            <span id="sync-description" class="visually-hidden" role="status"></span>
+          </div>
+          <button id="sync-retry" type="button" class="quiet" hidden>Erneut versuchen</button>
+        </div>
+        <div id="account-controls" hidden></div>
+      </div>
     </header>
     <main id="app" tabindex="-1"></main>
     <p id="audio-status" class="audio-status" role="status"></p>
